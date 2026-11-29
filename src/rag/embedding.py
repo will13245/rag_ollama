@@ -44,6 +44,10 @@ class BaseEmbedder:
 class OllamaEmbedder(BaseEmbedder):
     """调用 Ollama /api/embed 获取向量。"""
 
+    # bge-m3 的余弦相似度偏高；0.64 由开发集 q01-q10 标定，
+    # 详见 artifacts/eval/threshold_calibration_ollama.json。
+    default_min_score: float = 0.64
+
     def __init__(
         self,
         model: str = EMBED_MODEL,

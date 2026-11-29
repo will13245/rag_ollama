@@ -162,6 +162,7 @@ def automated_evidence_check(answer: Answer) -> dict:
         "citation_ids": answer.citation_ids,
         "unverified_citations": answer.unverified_citations,
         "citation_valid": bool(answer.citation_ids) and not answer.unverified_citations,
+        "empty_answer": answer.empty_answer,
         "numbers_in_answer": numbers,
         "numbers_not_in_cited_text": unsupported,
         "citations": [

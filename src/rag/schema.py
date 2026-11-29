@@ -100,10 +100,16 @@ class Answer:
     citations: list[Retrieved] = field(default_factory=list)
     citation_ids: list[int] = field(default_factory=list)
     unverified_citations: list[int] = field(default_factory=list)
+    empty_answer: bool = False
     latency_ms: float = 0.0
     model: str | None = None
 
     @property
     def trustworthy(self) -> bool:
-        """有有效引用且未被拒答，才算可核对答案。"""
-        return (not self.refused) and bool(self.citation_ids) and not self.unverified_citations
+        """有有效引用、正文非空且未被拒答，才算可核对答案。"""
+        return (
+            (not self.refused)
+            and bool(self.citation_ids)
+            and not self.unverified_citations
+            and not self.empty_answer
+        )

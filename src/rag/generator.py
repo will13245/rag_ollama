@@ -10,6 +10,7 @@ import urllib.request
 from src.rag.config import (
     GEN_MAX_TOKENS,
     GEN_MODEL,
+    GEN_REPEAT_PENALTY,
     GEN_TEMPERATURE,
     OLLAMA_BASE_URL,
     OLLAMA_TIMEOUT,
@@ -48,12 +49,14 @@ class OllamaGenerator(BaseGenerator):
         base_url: str = OLLAMA_BASE_URL,
         max_tokens: int = GEN_MAX_TOKENS,
         temperature: float = GEN_TEMPERATURE,
+        repeat_penalty: float = GEN_REPEAT_PENALTY,
         timeout: float = OLLAMA_TIMEOUT,
     ) -> None:
         self.model = model
         self.base_url = base_url.rstrip("/")
         self.max_tokens = max_tokens
         self.temperature = temperature
+        self.repeat_penalty = repeat_penalty
         self.timeout = timeout
 
     @staticmethod
@@ -84,6 +87,7 @@ class OllamaGenerator(BaseGenerator):
             "options": {
                 "temperature": self.temperature,
                 "num_predict": self.max_tokens,
+                "repeat_penalty": self.repeat_penalty,
             },
         }
         request = urllib.request.Request(
@@ -103,7 +107,10 @@ class OllamaGenerator(BaseGenerator):
 
         content = (data.get("message") or {}).get("content", "")
         if not content.strip():
-            raise GeneratorError("模型返回空内容")
+            raise GeneratorError(
+                f"模型返回空正文（可能是 max_tokens={self.max_tokens} 不足，"
+                f"思考型模型会先消耗预算输出推理段；请调大 RAG_GEN_MAX_TOKENS）"
+            )
         return content
 
 

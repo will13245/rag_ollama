@@ -28,7 +28,7 @@ CHUNK_OVERLAP = int(os.getenv("RAG_CHUNK_OVERLAP", "80"))
 # ---- 检索 ----
 TOP_K = int(os.getenv("RAG_TOP_K", "4"))
 SEARCH_POOL = int(os.getenv("RAG_SEARCH_POOL", "20"))
-MIN_SCORE = float(os.getenv("RAG_MIN_SCORE", "0.35"))
+MIN_SCORE = float(os.getenv("RAG_MIN_SCORE", "0.64"))
 
 # bge-small-zh 类模型需要查询指令；bge-m3 不需要，默认留空。
 QUERY_PREFIX = os.getenv("RAG_QUERY_PREFIX", "")
@@ -37,8 +37,10 @@ QUERY_PREFIX = os.getenv("RAG_QUERY_PREFIX", "")
 OLLAMA_BASE_URL = os.getenv("OLLAMA_BASE_URL", "http://127.0.0.1:11434")
 EMBED_MODEL = os.getenv("RAG_EMBED_MODEL", "bge-m3")
 GEN_MODEL = os.getenv("RAG_GEN_MODEL", "deepseek-r1:1.5b")
-GEN_MAX_TOKENS = int(os.getenv("RAG_GEN_MAX_TOKENS", "320"))
+GEN_MAX_TOKENS = int(os.getenv("RAG_GEN_MAX_TOKENS", "1024"))
 GEN_TEMPERATURE = float(os.getenv("RAG_GEN_TEMPERATURE", "0.0"))
+# 小模型容易陷入重复循环，用重复惩罚抑制（实测 1.05 可消除 q07 的循环且不误拒）。
+GEN_REPEAT_PENALTY = float(os.getenv("RAG_GEN_REPEAT_PENALTY", "1.05"))
 OLLAMA_TIMEOUT = float(os.getenv("RAG_OLLAMA_TIMEOUT", "300"))
 
 # ---- 文档 ----

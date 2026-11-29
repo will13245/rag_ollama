@@ -13,6 +13,18 @@ from src.rag.schema import Answer
 
 CITATION_RE = re.compile(r"\[S(\d+)\]")
 
+# 小模型常在有答案时再追加一句拒答，属于噪声，需在句末剥离。
+TRAILING_REFUSAL_RE = re.compile(
+    r"[\s，。；,.;]*(?:证据不足|evidence\s*不足)[，,、]?\s*无法回答[。.]?\s*$",
+    re.IGNORECASE,
+)
+
+
+def clean_answer(text: str) -> str:
+    """剥离答案末尾多余的拒答句；如果剥离后为空，保留原样交给拒答逻辑判断。"""
+    stripped = TRAILING_REFUSAL_RE.sub("", text).strip()
+    return stripped or text.strip()
+
 
 class RAGPipeline:
     def __init__(self, retriever: Retriever, generator: BaseGenerator) -> None:
@@ -46,7 +58,7 @@ class RAGPipeline:
             )
 
         raw = self.generator.generate(question, retrieved)
-        text = strip_thinking(raw)
+        text = clean_answer(strip_thinking(raw))
 
         numbers = [int(value) for value in CITATION_RE.findall(text)]
         valid_ids = sorted({value for value in numbers if 1 <= value <= len(retrieved)})
@@ -54,10 +66,16 @@ class RAGPipeline:
             {value for value in numbers if value < 1 or value > len(retrieved)}
         )
 
+        # 去掉引用标记与标点后若无实际内容，说明模型没有给出正文。
+        body = CITATION_RE.sub("", text).strip(" \n\t[]()（）【】。.，,；;：:")
+        empty_answer = not body
+
         refused = looks_like_refusal(text)
         reason: str | None = None
         if refused:
             reason = "生成模型判定证据不足"
+        elif empty_answer:
+            reason = "答案正文为空，需人工核对"
         elif invalid_ids:
             reason = f"存在越界引用 {invalid_ids}，需人工核对"
         elif not valid_ids:
@@ -72,6 +90,7 @@ class RAGPipeline:
             citations=retrieved,
             citation_ids=valid_ids,
             unverified_citations=invalid_ids,
+            empty_answer=empty_answer,
             latency_ms=round((time.perf_counter() - started) * 1000, 1),
             model=self.generator.model,
         )
