@@ -11,11 +11,14 @@
 | 评测 | 20 题检索评测、阈值标定协议、10 题回答初筛 | `src/rag/eval.py`、`scripts/run_eval.py`、`scripts/calibrate_threshold.py`、`data/eval/questions.json` | `feat(eval): add 20-question retrieval benchmark and threshold calibration` |
 | 测试 | 解析/索引/检索/回答/安全 共 60 项 | `tests/` | `test: add 60 pytest cases across ingest index retrieval and safety` |
 | 文档 | 实验报告、模型清单、Git 证据表、实测数据回填 | `docs/`、`README.md` | `docs: add experiment report model inventory and measured results` |
+| 调优-生成 | 思考型模型预算、重复惩罚、句末拒答清洗、空正文标记 | `src/rag/config.py`、`generator.py`、`pipeline.py`、`prompts.py`、`schema.py` | `feat(gen): tune deepseek token budget repeat penalty and answer cleaning` |
+| 调优-评测 | bge-m3 阈值标定、真实 DeepSeek 评测结果落盘 | `scripts/calibrate_threshold.py`、`artifacts/eval/` | `feat(eval): calibrate bge-m3 threshold and record real deepseek results` |
+| 文档回填 | 用实测数据替换占位符、补充真实模型 digest | `README.md`、`docs/`、`models/README.md` | `docs: update measured results with bge-m3 and deepseek outputs` |
 
 ## 二、提交数说明
 
 - 要求：至少 5 个可解释的非合并 Commit。
-- 实际：7 个非合并提交，覆盖基线、解析、检索、生成、评测、测试、文档。
+- 实际：10 个非合并提交，覆盖基线、解析、检索、生成、评测、测试、文档与两轮真实模型调优。
 
 ## 三、Issue 与 PR
 
