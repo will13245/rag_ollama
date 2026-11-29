@@ -1,0 +1,36 @@
+# 环境与密钥（绝不入库）
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# 虚拟环境
+.venv/
+venv/
+
+# 索引与运行产物（可重建，不入库）
+storage/*
+!storage/.gitkeep
+artifacts/run/
+
+# 模型权重（体积大，用下载脚本获取）
+models/*
+!models/README.md
+!models/.gitkeep
+
+# 日志（保留评测与测试证据）
+*.log
+!artifacts/**/*.log
+
+# IDE
+.idea/
+.vscode/
+
+# 系统
+.DS_Store
+Thumbs.db
