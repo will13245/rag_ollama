@@ -1,0 +1,4 @@
+﻿origin	https://github.com/will13245/rag_ollama.git (fetch)
+origin	https://github.com/will13245/rag_ollama.git (push)
+upstream	https://github.com/ollama/ollama.git (fetch)
+upstream	https://github.com/ollama/ollama.git (push)
