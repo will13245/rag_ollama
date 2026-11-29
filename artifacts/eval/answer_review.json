@@ -1,62 +1,51 @@
 {
   "note": "自动初筛结果，人工复核栏需逐题填写；不得以自动结果代替人工审查。",
-  "generator": "evidence",
+  "generator": "ollama",
   "rows": [
     {
       "question": "本科生一次最多可以借多少册图书？",
-      "mode": "evidence",
+      "mode": "ollama",
       "refused": false,
-      "reason": null,
-      "answer": "（证据抽取模式：以下为检索片段摘录，未经生成模型改写）\n[S1] 本科生一次最多可借 8 册图书。 研究生一次最多可借 12 册图书。 教职工一次最多可借 15 册图书。\n[S2] 普通图书借阅期限为 30 天。 每册图书最多续借 2 次，每次续借延长 15 天。 已被他人预约的图书不能续借。",
+      "reason": "答案正文为空，需人工核对",
+      "answer": "[S1]",
       "citation_ids": [
-        1,
-        2
+        1
       ],
       "unverified_citations": [],
       "citation_valid": true,
-      "numbers_in_answer": [
-        "8",
-        "12",
-        "15",
-        "30",
-        "2",
-        "15"
-      ],
+      "empty_answer": true,
+      "numbers_in_answer": [],
       "numbers_not_in_cited_text": [],
       "citations": [
         {
           "index": 1,
           "source": "library.md · 一、借阅权限与数量",
-          "score": 0.6527,
+          "score": 0.8424,
           "chunk_id": "library-e9437fea-b0-c0"
         },
         {
           "index": 2,
           "source": "library.md · 二、借阅期限与续借",
-          "score": 0.2663,
+          "score": 0.71,
           "chunk_id": "library-e9437fea-b1-c0"
         }
       ],
-      "latency_ms": 0.3
+      "latency_ms": 6361.6
     },
     {
       "question": "每册图书最多可以续借几次，每次延长多少天？",
-      "mode": "evidence",
+      "mode": "ollama",
       "refused": false,
       "reason": null,
-      "answer": "（证据抽取模式：以下为检索片段摘录，未经生成模型改写）\n[S1] 普通图书借阅期限为 30 天。 每册图书最多续借 2 次，每次续借延长 15 天。 已被他人预约的图书不能续借。\n[S2] 本科生一次最多可借 8 册图书。 研究生一次最多可借 12 册图书。 教职工一次最多可借 15 册图书。",
+      "answer": "每册图书最多可以续借2次，每次延长15天。 [S1]",
       "citation_ids": [
-        1,
-        2
+        1
       ],
       "unverified_citations": [],
       "citation_valid": true,
+      "empty_answer": false,
       "numbers_in_answer": [
-        "30",
         "2",
-        "15",
-        "8",
-        "12",
         "15"
       ],
       "numbers_not_in_cited_text": [],
@@ -64,88 +53,96 @@
         {
           "index": 1,
           "source": "library.md · 二、借阅期限与续借",
-          "score": 0.4713,
+          "score": 0.8164,
           "chunk_id": "library-e9437fea-b1-c0"
         },
         {
           "index": 2,
           "source": "library.md · 一、借阅权限与数量",
-          "score": 0.3761,
+          "score": 0.726,
           "chunk_id": "library-e9437fea-b0-c0"
+        },
+        {
+          "index": 3,
+          "source": "library.md · 三、逾期与赔偿",
+          "score": 0.646,
+          "chunk_id": "library-e9437fea-b2-c0"
         }
       ],
-      "latency_ms": 0.3
+      "latency_ms": 11330.8
     },
     {
       "question": "图书逾期每天每册要交多少滞纳金？",
-      "mode": "evidence",
+      "mode": "ollama",
       "refused": false,
       "reason": null,
-      "answer": "（证据抽取模式：以下为检索片段摘录，未经生成模型改写）\n[S1] 逾期归还每天每册收取 0.2 元滞纳金。 单册滞纳金累计上限为 20 元。 图书遗失需按原价 2 倍赔偿。",
+      "answer": "图书逾期每天每册要交0.2元滞纳金。 [S1]",
       "citation_ids": [
         1
       ],
       "unverified_citations": [],
       "citation_valid": true,
+      "empty_answer": false,
       "numbers_in_answer": [
-        "0.2",
-        "20",
-        "2"
+        "0.2"
       ],
       "numbers_not_in_cited_text": [],
       "citations": [
         {
           "index": 1,
           "source": "library.md · 三、逾期与赔偿",
-          "score": 0.4038,
+          "score": 0.8564,
           "chunk_id": "library-e9437fea-b2-c0"
         }
       ],
-      "latency_ms": 0.2
+      "latency_ms": 7704.4
     },
     {
       "question": "单册图书的滞纳金上限是多少钱？",
-      "mode": "evidence",
+      "mode": "ollama",
       "refused": false,
       "reason": null,
-      "answer": "（证据抽取模式：以下为检索片段摘录，未经生成模型改写）\n[S1] 逾期归还每天每册收取 0.2 元滞纳金。 单册滞纳金累计上限为 20 元。 图书遗失需按原价 2 倍赔偿。",
+      "answer": "单册图书的滞纳金上限是20元，来自[S1]。 [S1]提到单册滞纳金累计上限为20元。\n\n[S1]",
       "citation_ids": [
         1
       ],
       "unverified_citations": [],
       "citation_valid": true,
+      "empty_answer": false,
       "numbers_in_answer": [
-        "0.2",
         "20",
-        "2"
+        "20"
       ],
       "numbers_not_in_cited_text": [],
       "citations": [
         {
           "index": 1,
           "source": "library.md · 三、逾期与赔偿",
-          "score": 0.3475,
+          "score": 0.7819,
           "chunk_id": "library-e9437fea-b2-c0"
+        },
+        {
+          "index": 2,
+          "source": "library.md · 一、借阅权限与数量",
+          "score": 0.655,
+          "chunk_id": "library-e9437fea-b0-c0"
         }
       ],
-      "latency_ms": 0.1
+      "latency_ms": 9125.5
     },
     {
       "question": "图书馆周六和周日的开放时间是几点到几点？",
-      "mode": "evidence",
+      "mode": "ollama",
       "refused": false,
       "reason": null,
-      "answer": "（证据抽取模式：以下为检索片段摘录，未经生成模型改写）\n[S1] 周一至周五开放时间为 08:00 至 22:00。 周六与周日开放时间为 09:00 至 21:00。 法定节假日开放时间另行公告。",
+      "answer": "图书馆周六和周日的开放时间是 09:00 至 21:00，[S1]。",
       "citation_ids": [
         1
       ],
       "unverified_citations": [],
       "citation_valid": true,
+      "empty_answer": false,
       "numbers_in_answer": [
-        "08",
-        "00",
-        "22",
-        "00",
         "09",
         "00",
         "21",
@@ -156,23 +153,24 @@
         {
           "index": 1,
           "source": "library.md · 四、开放时间",
-          "score": 0.2624,
+          "score": 0.702,
           "chunk_id": "library-e9437fea-b3-c0"
         }
       ],
-      "latency_ms": 0.1
+      "latency_ms": 15122.2
     },
     {
       "question": "研讨间需要提前多久预约？",
-      "mode": "evidence",
+      "mode": "ollama",
       "refused": false,
       "reason": null,
-      "answer": "（证据抽取模式：以下为检索片段摘录，未经生成模型改写）\n[S1] 研讨间需提前 1 天在图书馆系统预约。 每次预约最长使用 2 小时。 研讨间最少使用人数为 3 人。",
+      "answer": "[S1] library.md · 五、研讨间预约  \n研讨间需提前 1 天在图书馆系统预约。每次预约最长使用 2 小时。研讨间最少使用人数为 3 人。  \n\n[S1]",
       "citation_ids": [
         1
       ],
       "unverified_citations": [],
       "citation_valid": true,
+      "empty_answer": false,
       "numbers_in_answer": [
         "1",
         "2",
@@ -183,182 +181,133 @@
         {
           "index": 1,
           "source": "library.md · 五、研讨间预约",
-          "score": 0.3731,
+          "score": 0.8217,
           "chunk_id": "library-e9437fea-b4-c0"
         }
       ],
-      "latency_ms": 0.1
+      "latency_ms": 5724.7
     },
     {
       "question": "研讨间一次最长可以使用多长时间？",
-      "mode": "evidence",
+      "mode": "ollama",
       "refused": false,
       "reason": null,
-      "answer": "（证据抽取模式：以下为检索片段摘录，未经生成模型改写）\n[S1] 研讨间需提前 1 天在图书馆系统预约。 每次预约最长使用 2 小时。 研讨间最少使用人数为 3 人。",
+      "answer": "[S1]中的内容明确指出“每次预约最长使用 2 小时”，因此答案是 [S1]。",
       "citation_ids": [
         1
       ],
       "unverified_citations": [],
       "citation_valid": true,
+      "empty_answer": false,
       "numbers_in_answer": [
-        "1",
-        "2",
-        "3"
-      ],
-      "numbers_not_in_cited_text": [],
-      "citations": [
-        {
-          "index": 1,
-          "source": "library.md · 五、研讨间预约",
-          "score": 0.3082,
-          "chunk_id": "library-e9437fea-b4-c0"
-        }
-      ],
-      "latency_ms": 0.1
-    },
-    {
-      "question": "实验室有几台高性能计算服务器？",
-      "mode": "evidence",
-      "refused": false,
-      "reason": null,
-      "answer": "（证据抽取模式：以下为检索片段摘录，未经生成模型改写）\n[S1] 实验室现有高性能计算服务器 4 台。 图形工作站 6 台，均配备 24 GB 显存。 网络测试仪 2 台。\n[S2] 使用高性能计算服务器需提前 3 个工作日在管理系统提交申请。 申请需经导师审批后方可使用。 临时申请需实验室主任签字。\n[S3] 单次使用高性能计算服务器上限为 6 小时。 同一账号每天累计使用不得超过 8 小时。 使用结束后数据保留 14 天，逾期自动清理。",
-      "citation_ids": [
-        1,
-        2,
-        3
-      ],
-      "unverified_citations": [],
-      "citation_valid": true,
-      "numbers_in_answer": [
-        "4",
-        "6",
-        "24",
-        "2",
-        "3",
-        "6",
-        "8",
-        "14"
-      ],
-      "numbers_not_in_cited_text": [],
-      "citations": [
-        {
-          "index": 1,
-          "source": "lab.md · 一、设备清单",
-          "score": 0.4597,
-          "chunk_id": "lab-a202d9fc-b0-c0"
-        },
-        {
-          "index": 2,
-          "source": "lab.md · 二、申请流程",
-          "score": 0.2857,
-          "chunk_id": "lab-a202d9fc-b1-c0"
-        },
-        {
-          "index": 3,
-          "source": "lab.md · 三、使用限制",
-          "score": 0.2724,
-          "chunk_id": "lab-a202d9fc-b2-c0"
-        }
-      ],
-      "latency_ms": 0.1
-    },
-    {
-      "question": "使用高性能计算服务器需要提前几个工作日申请？",
-      "mode": "evidence",
-      "refused": false,
-      "reason": null,
-      "answer": "（证据抽取模式：以下为检索片段摘录，未经生成模型改写）\n[S1] 使用高性能计算服务器需提前 3 个工作日在管理系统提交申请。 申请需经导师审批后方可使用。 临时申请需实验室主任签字。\n[S2] 实验室现有高性能计算服务器 4 台。 图形工作站 6 台，均配备 24 GB 显存。 网络测试仪 2 台。\n[S3] 单次使用高性能计算服务器上限为 6 小时。 同一账号每天累计使用不得超过 8 小时。 使用结束后数据保留 14 天，逾期自动清理。",
-      "citation_ids": [
-        1,
-        2,
-        3
-      ],
-      "unverified_citations": [],
-      "citation_valid": true,
-      "numbers_in_answer": [
-        "3",
-        "4",
-        "6",
-        "24",
-        "2",
-        "6",
-        "8",
-        "14"
-      ],
-      "numbers_not_in_cited_text": [],
-      "citations": [
-        {
-          "index": 1,
-          "source": "lab.md · 二、申请流程",
-          "score": 0.5062,
-          "chunk_id": "lab-a202d9fc-b1-c0"
-        },
-        {
-          "index": 2,
-          "source": "lab.md · 一、设备清单",
-          "score": 0.3137,
-          "chunk_id": "lab-a202d9fc-b0-c0"
-        },
-        {
-          "index": 3,
-          "source": "lab.md · 三、使用限制",
-          "score": 0.3078,
-          "chunk_id": "lab-a202d9fc-b2-c0"
-        },
-        {
-          "index": 4,
-          "source": "lab.md · 四、违规处理",
-          "score": 0.2767,
-          "chunk_id": "lab-a202d9fc-b3-c0"
-        }
-      ],
-      "latency_ms": 0.1
-    },
-    {
-      "question": "单次使用高性能计算服务器最长可以多少小时？",
-      "mode": "evidence",
-      "refused": false,
-      "reason": null,
-      "answer": "（证据抽取模式：以下为检索片段摘录，未经生成模型改写）\n[S1] 单次使用高性能计算服务器上限为 6 小时。 同一账号每天累计使用不得超过 8 小时。 使用结束后数据保留 14 天，逾期自动清理。\n[S2] 使用高性能计算服务器需提前 3 个工作日在管理系统提交申请。 申请需经导师审批后方可使用。 临时申请需实验室主任签字。\n[S3] 实验室现有高性能计算服务器 4 台。 图形工作站 6 台，均配备 24 GB 显存。 网络测试仪 2 台。",
-      "citation_ids": [
-        1,
-        2,
-        3
-      ],
-      "unverified_citations": [],
-      "citation_valid": true,
-      "numbers_in_answer": [
-        "6",
-        "8",
-        "14",
-        "3",
-        "4",
-        "6",
-        "24",
         "2"
       ],
       "numbers_not_in_cited_text": [],
       "citations": [
         {
           "index": 1,
+          "source": "library.md · 五、研讨间预约",
+          "score": 0.7897,
+          "chunk_id": "library-e9437fea-b4-c0"
+        }
+      ],
+      "latency_ms": 7347.0
+    },
+    {
+      "question": "实验室有几台高性能计算服务器？",
+      "mode": "ollama",
+      "refused": false,
+      "reason": null,
+      "answer": "[4] [S1]",
+      "citation_ids": [
+        1
+      ],
+      "unverified_citations": [],
+      "citation_valid": true,
+      "empty_answer": false,
+      "numbers_in_answer": [
+        "4"
+      ],
+      "numbers_not_in_cited_text": [],
+      "citations": [
+        {
+          "index": 1,
+          "source": "lab.md · 一、设备清单",
+          "score": 0.8148,
+          "chunk_id": "lab-a202d9fc-b0-c0"
+        },
+        {
+          "index": 2,
+          "source": "lab.md · 二、申请流程",
+          "score": 0.6432,
+          "chunk_id": "lab-a202d9fc-b1-c0"
+        }
+      ],
+      "latency_ms": 6645.0
+    },
+    {
+      "question": "使用高性能计算服务器需要提前几个工作日申请？",
+      "mode": "ollama",
+      "refused": false,
+      "reason": null,
+      "answer": "[S1] lab.md · 二、申请流程\n使用高性能计算服务器需提前 3 个工作日在管理系统提交申请。",
+      "citation_ids": [
+        1
+      ],
+      "unverified_citations": [],
+      "citation_valid": true,
+      "empty_answer": false,
+      "numbers_in_answer": [
+        "3"
+      ],
+      "numbers_not_in_cited_text": [],
+      "citations": [
+        {
+          "index": 1,
+          "source": "lab.md · 二、申请流程",
+          "score": 0.8405,
+          "chunk_id": "lab-a202d9fc-b1-c0"
+        },
+        {
+          "index": 2,
           "source": "lab.md · 三、使用限制",
-          "score": 0.4371,
+          "score": 0.7276,
+          "chunk_id": "lab-a202d9fc-b2-c0"
+        }
+      ],
+      "latency_ms": 5452.8
+    },
+    {
+      "question": "单次使用高性能计算服务器最长可以多少小时？",
+      "mode": "ollama",
+      "refused": false,
+      "reason": null,
+      "answer": "单次使用高性能计算服务器最长可以6小时。 [S1]",
+      "citation_ids": [
+        1
+      ],
+      "unverified_citations": [],
+      "citation_valid": true,
+      "empty_answer": false,
+      "numbers_in_answer": [
+        "6"
+      ],
+      "numbers_not_in_cited_text": [],
+      "citations": [
+        {
+          "index": 1,
+          "source": "lab.md · 三、使用限制",
+          "score": 0.8362,
           "chunk_id": "lab-a202d9fc-b2-c0"
         },
         {
           "index": 2,
           "source": "lab.md · 二、申请流程",
-          "score": 0.3561,
+          "score": 0.6903,
           "chunk_id": "lab-a202d9fc-b1-c0"
-        },
-        {
-          "index": 3,
-          "source": "lab.md · 一、设备清单",
-          "score": 0.3185,
-          "chunk_id": "lab-a202d9fc-b0-c0"
         }
       ],
-      "latency_ms": 0.1
+      "latency_ms": 6852.4
     }
   ]
 }

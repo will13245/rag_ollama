@@ -11,6 +11,7 @@
 
 from __future__ import annotations
 
+import argparse
 import json
 import sys
 from pathlib import Path
@@ -31,9 +32,16 @@ DEV_IDS = {f"q{index:02d}" for index in range(1, 11)}
 
 
 def main() -> int:
+    parser = argparse.ArgumentParser(description="标定检索相似度阈值")
+    parser.add_argument(
+        "--embedder", default="hashing", choices=["hashing", "ollama"],
+        help="标定所用的嵌入后端；需与建索引时一致",
+    )
+    args = parser.parse_args()
+
     documents, _duplicates, _failures = scan_documents(DOCS_DIR)
     chunks = chunk_documents(documents)
-    embedder = build_embedder("hashing")
+    embedder = build_embedder(args.embedder)
     index = VectorIndex.build(chunks, embedder)
     retriever = Retriever(index=index, embedder=embedder, top_k=10, min_score=0.0)
 
@@ -91,7 +99,12 @@ def main() -> int:
     }
 
     ARTIFACTS_EVAL_DIR.mkdir(parents=True, exist_ok=True)
-    path = ARTIFACTS_EVAL_DIR / "threshold_calibration.json"
+    name = (
+        "threshold_calibration.json"
+        if args.embedder == "hashing"
+        else f"threshold_calibration_{args.embedder}.json"
+    )
+    path = ARTIFACTS_EVAL_DIR / name
     path.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
 
     print("== 域内标准证据最高分 ==")

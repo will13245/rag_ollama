@@ -2,20 +2,20 @@
   "in_domain_count": 16,
   "out_of_domain_count": 4,
   "thresholds": {
-    "min_score": 0.25,
+    "min_score": 0.64,
     "top_k": 4
   },
-  "embedder": "fallback:hashing-char-ngram-512",
+  "embedder": "ollama:bge-m3",
   "recall_at": {
-    "recall@1": 0.9375,
+    "recall@1": 1.0,
     "recall@3": 1.0,
     "recall@5": 1.0
   },
-  "mrr": 0.9688,
+  "mrr": 1.0,
   "no_answer_false_hit_rate": 0.0,
   "latency_ms": {
-    "mean": 0.1,
-    "p95": 0.1
+    "mean": 73.4,
+    "p95": 83.8
   },
   "details": [
     {
@@ -27,9 +27,9 @@
       "top_ids": [
         "library-e9437fea-b0-c0",
         "library-e9437fea-b1-c0",
-        "lab-a202d9fc-b2-c0",
-        "dorm-d75f1fc0-b4-c0",
-        "dorm-d75f1fc0-b2-c0"
+        "library-e9437fea-b2-c0",
+        "dorm-d75f1fc0-b1-c0",
+        "library-e9437fea-b4-c0"
       ],
       "first_relevant_rank": 1
     },
@@ -42,9 +42,9 @@
       "top_ids": [
         "library-e9437fea-b1-c0",
         "library-e9437fea-b0-c0",
-        "course-b3464df7-b0-c0",
-        "dorm-d75f1fc0-b0-c0",
-        "library-e9437fea-b3-c0"
+        "library-e9437fea-b2-c0",
+        "library-e9437fea-b4-c0",
+        "lab-a202d9fc-b2-c0"
       ],
       "first_relevant_rank": 1
     },
@@ -58,7 +58,7 @@
         "library-e9437fea-b2-c0",
         "library-e9437fea-b1-c0",
         "library-e9437fea-b0-c0",
-        "dorm-d75f1fc0-b0-c0",
+        "lab-a202d9fc-b3-c0",
         "lab-a202d9fc-b2-c0"
       ],
       "first_relevant_rank": 1
@@ -71,10 +71,10 @@
       ],
       "top_ids": [
         "library-e9437fea-b2-c0",
-        "library-e9437fea-b1-c0",
         "library-e9437fea-b0-c0",
-        "course-b3464df7-b3-c0",
-        "course-b3464df7-b2-c0"
+        "library-e9437fea-b1-c0",
+        "lab-a202d9fc-b2-c0",
+        "library-e9437fea-b4-c0"
       ],
       "first_relevant_rank": 1
     },
@@ -86,10 +86,10 @@
       ],
       "top_ids": [
         "library-e9437fea-b3-c0",
-        "dorm-d75f1fc0-b4-c0",
-        "dorm-d75f1fc0-b3-c0",
-        "lab-a202d9fc-b3-c0",
-        "library-e9437fea-b4-c0"
+        "dorm-d75f1fc0-b0-c0",
+        "library-e9437fea-b4-c0",
+        "library-e9437fea-b1-c0",
+        "library-e9437fea-b0-c0"
       ],
       "first_relevant_rank": 1
     },
@@ -101,10 +101,10 @@
       ],
       "top_ids": [
         "library-e9437fea-b4-c0",
-        "library-e9437fea-b3-c0",
         "lab-a202d9fc-b1-c0",
-        "library-e9437fea-b2-c0",
-        "library-e9437fea-b1-c0"
+        "course-b3464df7-b2-c0",
+        "dorm-d75f1fc0-b0-c0",
+        "library-e9437fea-b3-c0"
       ],
       "first_relevant_rank": 1
     },
@@ -116,10 +116,10 @@
       ],
       "top_ids": [
         "library-e9437fea-b4-c0",
-        "library-e9437fea-b3-c0",
-        "library-e9437fea-b0-c0",
         "lab-a202d9fc-b2-c0",
-        "lab-a202d9fc-b3-c0"
+        "course-b3464df7-b2-c0",
+        "library-e9437fea-b1-c0",
+        "dorm-d75f1fc0-b0-c0"
       ],
       "first_relevant_rank": 1
     },
@@ -132,9 +132,9 @@
       "top_ids": [
         "lab-a202d9fc-b0-c0",
         "lab-a202d9fc-b1-c0",
+        "dorm-d75f1fc0-b1-c0",
         "lab-a202d9fc-b2-c0",
-        "course-b3464df7-b2-c0",
-        "course-b3464df7-b0-c0"
+        "library-e9437fea-b4-c0"
       ],
       "first_relevant_rank": 1
     },
@@ -146,10 +146,10 @@
       ],
       "top_ids": [
         "lab-a202d9fc-b1-c0",
-        "lab-a202d9fc-b0-c0",
         "lab-a202d9fc-b2-c0",
-        "lab-a202d9fc-b3-c0",
-        "course-b3464df7-b2-c0"
+        "lab-a202d9fc-b0-c0",
+        "library-e9437fea-b4-c0",
+        "dorm-d75f1fc0-b2-c0"
       ],
       "first_relevant_rank": 1
     },
@@ -164,7 +164,7 @@
         "lab-a202d9fc-b1-c0",
         "lab-a202d9fc-b0-c0",
         "library-e9437fea-b4-c0",
-        "lab-a202d9fc-b3-c0"
+        "dorm-d75f1fc0-b1-c0"
       ],
       "first_relevant_rank": 1
     },
@@ -175,13 +175,13 @@
         "lab-a202d9fc-b2-c0"
       ],
       "top_ids": [
-        "lab-a202d9fc-b0-c0",
         "lab-a202d9fc-b2-c0",
         "lab-a202d9fc-b1-c0",
-        "dorm-d75f1fc0-b0-c0",
-        "library-e9437fea-b3-c0"
+        "course-b3464df7-b3-c0",
+        "lab-a202d9fc-b0-c0",
+        "course-b3464df7-b0-c0"
       ],
-      "first_relevant_rank": 2
+      "first_relevant_rank": 1
     },
     {
       "id": "q12",
@@ -191,10 +191,10 @@
       ],
       "top_ids": [
         "lab-a202d9fc-b3-c0",
-        "lab-a202d9fc-b2-c0",
-        "lab-a202d9fc-b1-c0",
-        "course-b3464df7-b0-c0",
-        "library-e9437fea-b4-c0"
+        "dorm-d75f1fc0-b3-c0",
+        "course-b3464df7-b3-c0",
+        "dorm-d75f1fc0-b1-c0",
+        "lab-a202d9fc-b2-c0"
       ],
       "first_relevant_rank": 1
     },
@@ -206,10 +206,10 @@
       ],
       "top_ids": [
         "course-b3464df7-b0-c0",
-        "lab-a202d9fc-b0-c0",
         "course-b3464df7-b2-c0",
         "course-b3464df7-b1-c0",
-        "dorm-d75f1fc0-b4-c0"
+        "dorm-d75f1fc0-b0-c0",
+        "course-b3464df7-b3-c0"
       ],
       "first_relevant_rank": 1
     },
@@ -222,9 +222,9 @@
       "top_ids": [
         "course-b3464df7-b1-c0",
         "course-b3464df7-b2-c0",
+        "dorm-d75f1fc0-b0-c0",
         "course-b3464df7-b0-c0",
-        "dorm-d75f1fc0-b4-c0",
-        "dorm-d75f1fc0-b0-c0"
+        "library-e9437fea-b2-c0"
       ],
       "first_relevant_rank": 1
     },
@@ -236,10 +236,10 @@
       ],
       "top_ids": [
         "course-b3464df7-b2-c0",
-        "lab-a202d9fc-b1-c0",
         "course-b3464df7-b1-c0",
-        "lab-a202d9fc-b3-c0",
-        "dorm-d75f1fc0-b4-c0"
+        "lab-a202d9fc-b1-c0",
+        "library-e9437fea-b4-c0",
+        "dorm-d75f1fc0-b0-c0"
       ],
       "first_relevant_rank": 1
     },
@@ -251,10 +251,10 @@
       ],
       "top_ids": [
         "dorm-d75f1fc0-b0-c0",
-        "library-e9437fea-b2-c0",
+        "dorm-d75f1fc0-b1-c0",
         "dorm-d75f1fc0-b3-c0",
-        "lab-a202d9fc-b1-c0",
-        "library-e9437fea-b1-c0"
+        "lab-a202d9fc-b3-c0",
+        "dorm-d75f1fc0-b2-c0"
       ],
       "first_relevant_rank": 1
     }
