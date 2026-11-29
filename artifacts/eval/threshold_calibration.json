@@ -1,0 +1,38 @@
+{
+  "embedder": "fallback:hashing-char-ngram-512",
+  "protocol": "开发集 q01-q10 选阈值，保留集 q11-q20 验证",
+  "in_domain_scores": {
+    "q01": 0.6527,
+    "q02": 0.4713,
+    "q03": 0.4038,
+    "q04": 0.3475,
+    "q05": 0.2624,
+    "q06": 0.3731,
+    "q07": 0.3082,
+    "q08": 0.4597,
+    "q09": 0.5062,
+    "q10": 0.4371,
+    "q11": 0.2033,
+    "q12": 0.3368,
+    "q13": 0.7044,
+    "q14": 0.2462,
+    "q15": 0.4225,
+    "q16": 0.2821
+  },
+  "out_of_domain_scores": {
+    "q17": 0.137,
+    "q18": 0.2393,
+    "q19": 0.1316,
+    "q20": 0.2053
+  },
+  "dev_min": 0.2624,
+  "out_of_domain_max": 0.2393,
+  "suggested_threshold": 0.25,
+  "dev_coverage": "10/10",
+  "holdout_domain_coverage": "4/6",
+  "holdout_missed": [
+    "q11",
+    "q14"
+  ],
+  "out_of_domain_false_hits": []
+}

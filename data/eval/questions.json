@@ -1,0 +1,142 @@
+[
+  {
+    "id": "q01",
+    "question": "本科生一次最多可以借多少册图书？",
+    "in_domain": true,
+    "gold_doc": "library.md",
+    "gold_anchors": ["本科生一次最多可借 8 册图书。"]
+  },
+  {
+    "id": "q02",
+    "question": "每册图书最多可以续借几次，每次延长多少天？",
+    "in_domain": true,
+    "gold_doc": "library.md",
+    "gold_anchors": ["每册图书最多续借 2 次，每次续借延长 15 天。"]
+  },
+  {
+    "id": "q03",
+    "question": "图书逾期每天每册要交多少滞纳金？",
+    "in_domain": true,
+    "gold_doc": "library.md",
+    "gold_anchors": ["逾期归还每天每册收取 0.2 元滞纳金。"]
+  },
+  {
+    "id": "q04",
+    "question": "单册图书的滞纳金上限是多少钱？",
+    "in_domain": true,
+    "gold_doc": "library.md",
+    "gold_anchors": ["单册滞纳金累计上限为 20 元。"]
+  },
+  {
+    "id": "q05",
+    "question": "图书馆周六和周日的开放时间是几点到几点？",
+    "in_domain": true,
+    "gold_doc": "library.md",
+    "gold_anchors": ["周六与周日开放时间为 09:00 至 21:00。"]
+  },
+  {
+    "id": "q06",
+    "question": "研讨间需要提前多久预约？",
+    "in_domain": true,
+    "gold_doc": "library.md",
+    "gold_anchors": ["研讨间需提前 1 天在图书馆系统预约。"]
+  },
+  {
+    "id": "q07",
+    "question": "研讨间一次最长可以使用多长时间？",
+    "in_domain": true,
+    "gold_doc": "library.md",
+    "gold_anchors": ["每次预约最长使用 2 小时。"]
+  },
+  {
+    "id": "q08",
+    "question": "实验室有几台高性能计算服务器？",
+    "in_domain": true,
+    "gold_doc": "lab.md",
+    "gold_anchors": ["实验室现有高性能计算服务器 4 台。"]
+  },
+  {
+    "id": "q09",
+    "question": "使用高性能计算服务器需要提前几个工作日申请？",
+    "in_domain": true,
+    "gold_doc": "lab.md",
+    "gold_anchors": ["使用高性能计算服务器需提前 3 个工作日在管理系统提交申请。"]
+  },
+  {
+    "id": "q10",
+    "question": "单次使用高性能计算服务器最长可以多少小时？",
+    "in_domain": true,
+    "gold_doc": "lab.md",
+    "gold_anchors": ["单次使用高性能计算服务器上限为 6 小时。"]
+  },
+  {
+    "id": "q11",
+    "question": "实验数据在服务器上会保留多少天？",
+    "in_domain": true,
+    "gold_doc": "lab.md",
+    "gold_anchors": ["使用结束后数据保留 14 天，逾期自动清理。"]
+  },
+  {
+    "id": "q12",
+    "question": "违规使用或私自安装软件会有什么处理？",
+    "in_domain": true,
+    "gold_doc": "lab.md",
+    "gold_anchors": ["违规使用或私自安装软件者，停用账号 30 天。"]
+  },
+  {
+    "id": "q13",
+    "question": "平时成绩和期末考试成绩各占总评的多少比例？",
+    "in_domain": true,
+    "gold_doc": "course.md",
+    "gold_anchors": ["平时成绩占总评的 40%，期末考试成绩占 60%。"]
+  },
+  {
+    "id": "q14",
+    "question": "缺勤达到什么程度不能参加期末考试？",
+    "in_domain": true,
+    "gold_doc": "course.md",
+    "gold_anchors": ["无故缺勤累计超过总学时三分之一者，不得参加期末考试。"]
+  },
+  {
+    "id": "q15",
+    "question": "申请缓考需要提前几天提交申请？",
+    "in_domain": true,
+    "gold_doc": "course.md",
+    "gold_anchors": ["申请缓考需在考试前 3 天提交申请并附证明材料。"]
+  },
+  {
+    "id": "q16",
+    "question": "宿舍网络每天晚上几点断开？",
+    "in_domain": true,
+    "gold_doc": "dorm.md",
+    "gold_anchors": ["宿舍网络每晚 23:30 断开，次日 06:00 恢复。"]
+  },
+  {
+    "id": "q17",
+    "question": "学校食堂早上几点开始供应早餐？",
+    "in_domain": false,
+    "gold_doc": null,
+    "gold_anchors": []
+  },
+  {
+    "id": "q18",
+    "question": "校园卡丢失以后应该如何补办？",
+    "in_domain": false,
+    "gold_doc": null,
+    "gold_anchors": []
+  },
+  {
+    "id": "q19",
+    "question": "学校一共有几个校区？",
+    "in_domain": false,
+    "gold_doc": null,
+    "gold_anchors": []
+  },
+  {
+    "id": "q20",
+    "question": "如何申请国家奖学金？",
+    "in_domain": false,
+    "gold_doc": null,
+    "gold_anchors": []
+  }
+]

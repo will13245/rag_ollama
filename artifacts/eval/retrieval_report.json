@@ -1,0 +1,288 @@
+{
+  "in_domain_count": 16,
+  "out_of_domain_count": 4,
+  "thresholds": {
+    "min_score": 0.25,
+    "top_k": 4
+  },
+  "embedder": "fallback:hashing-char-ngram-512",
+  "recall_at": {
+    "recall@1": 0.9375,
+    "recall@3": 1.0,
+    "recall@5": 1.0
+  },
+  "mrr": 0.9688,
+  "no_answer_false_hit_rate": 0.0,
+  "latency_ms": {
+    "mean": 0.1,
+    "p95": 0.1
+  },
+  "details": [
+    {
+      "id": "q01",
+      "question": "本科生一次最多可以借多少册图书？",
+      "gold_chunk_ids": [
+        "library-e9437fea-b0-c0"
+      ],
+      "top_ids": [
+        "library-e9437fea-b0-c0",
+        "library-e9437fea-b1-c0",
+        "lab-a202d9fc-b2-c0",
+        "dorm-d75f1fc0-b4-c0",
+        "dorm-d75f1fc0-b2-c0"
+      ],
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "q02",
+      "question": "每册图书最多可以续借几次，每次延长多少天？",
+      "gold_chunk_ids": [
+        "library-e9437fea-b1-c0"
+      ],
+      "top_ids": [
+        "library-e9437fea-b1-c0",
+        "library-e9437fea-b0-c0",
+        "course-b3464df7-b0-c0",
+        "dorm-d75f1fc0-b0-c0",
+        "library-e9437fea-b3-c0"
+      ],
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "q03",
+      "question": "图书逾期每天每册要交多少滞纳金？",
+      "gold_chunk_ids": [
+        "library-e9437fea-b2-c0"
+      ],
+      "top_ids": [
+        "library-e9437fea-b2-c0",
+        "library-e9437fea-b1-c0",
+        "library-e9437fea-b0-c0",
+        "dorm-d75f1fc0-b0-c0",
+        "lab-a202d9fc-b2-c0"
+      ],
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "q04",
+      "question": "单册图书的滞纳金上限是多少钱？",
+      "gold_chunk_ids": [
+        "library-e9437fea-b2-c0"
+      ],
+      "top_ids": [
+        "library-e9437fea-b2-c0",
+        "library-e9437fea-b1-c0",
+        "library-e9437fea-b0-c0",
+        "course-b3464df7-b3-c0",
+        "course-b3464df7-b2-c0"
+      ],
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "q05",
+      "question": "图书馆周六和周日的开放时间是几点到几点？",
+      "gold_chunk_ids": [
+        "library-e9437fea-b3-c0"
+      ],
+      "top_ids": [
+        "library-e9437fea-b3-c0",
+        "dorm-d75f1fc0-b4-c0",
+        "dorm-d75f1fc0-b3-c0",
+        "lab-a202d9fc-b3-c0",
+        "library-e9437fea-b4-c0"
+      ],
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "q06",
+      "question": "研讨间需要提前多久预约？",
+      "gold_chunk_ids": [
+        "library-e9437fea-b4-c0"
+      ],
+      "top_ids": [
+        "library-e9437fea-b4-c0",
+        "library-e9437fea-b3-c0",
+        "lab-a202d9fc-b1-c0",
+        "library-e9437fea-b2-c0",
+        "library-e9437fea-b1-c0"
+      ],
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "q07",
+      "question": "研讨间一次最长可以使用多长时间？",
+      "gold_chunk_ids": [
+        "library-e9437fea-b4-c0"
+      ],
+      "top_ids": [
+        "library-e9437fea-b4-c0",
+        "library-e9437fea-b3-c0",
+        "library-e9437fea-b0-c0",
+        "lab-a202d9fc-b2-c0",
+        "lab-a202d9fc-b3-c0"
+      ],
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "q08",
+      "question": "实验室有几台高性能计算服务器？",
+      "gold_chunk_ids": [
+        "lab-a202d9fc-b0-c0"
+      ],
+      "top_ids": [
+        "lab-a202d9fc-b0-c0",
+        "lab-a202d9fc-b1-c0",
+        "lab-a202d9fc-b2-c0",
+        "course-b3464df7-b2-c0",
+        "course-b3464df7-b0-c0"
+      ],
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "q09",
+      "question": "使用高性能计算服务器需要提前几个工作日申请？",
+      "gold_chunk_ids": [
+        "lab-a202d9fc-b1-c0"
+      ],
+      "top_ids": [
+        "lab-a202d9fc-b1-c0",
+        "lab-a202d9fc-b0-c0",
+        "lab-a202d9fc-b2-c0",
+        "lab-a202d9fc-b3-c0",
+        "course-b3464df7-b2-c0"
+      ],
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "q10",
+      "question": "单次使用高性能计算服务器最长可以多少小时？",
+      "gold_chunk_ids": [
+        "lab-a202d9fc-b2-c0"
+      ],
+      "top_ids": [
+        "lab-a202d9fc-b2-c0",
+        "lab-a202d9fc-b1-c0",
+        "lab-a202d9fc-b0-c0",
+        "library-e9437fea-b4-c0",
+        "lab-a202d9fc-b3-c0"
+      ],
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "q11",
+      "question": "实验数据在服务器上会保留多少天？",
+      "gold_chunk_ids": [
+        "lab-a202d9fc-b2-c0"
+      ],
+      "top_ids": [
+        "lab-a202d9fc-b0-c0",
+        "lab-a202d9fc-b2-c0",
+        "lab-a202d9fc-b1-c0",
+        "dorm-d75f1fc0-b0-c0",
+        "library-e9437fea-b3-c0"
+      ],
+      "first_relevant_rank": 2
+    },
+    {
+      "id": "q12",
+      "question": "违规使用或私自安装软件会有什么处理？",
+      "gold_chunk_ids": [
+        "lab-a202d9fc-b3-c0"
+      ],
+      "top_ids": [
+        "lab-a202d9fc-b3-c0",
+        "lab-a202d9fc-b2-c0",
+        "lab-a202d9fc-b1-c0",
+        "course-b3464df7-b0-c0",
+        "library-e9437fea-b4-c0"
+      ],
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "q13",
+      "question": "平时成绩和期末考试成绩各占总评的多少比例？",
+      "gold_chunk_ids": [
+        "course-b3464df7-b0-c0"
+      ],
+      "top_ids": [
+        "course-b3464df7-b0-c0",
+        "lab-a202d9fc-b0-c0",
+        "course-b3464df7-b2-c0",
+        "course-b3464df7-b1-c0",
+        "dorm-d75f1fc0-b4-c0"
+      ],
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "q14",
+      "question": "缺勤达到什么程度不能参加期末考试？",
+      "gold_chunk_ids": [
+        "course-b3464df7-b1-c0"
+      ],
+      "top_ids": [
+        "course-b3464df7-b1-c0",
+        "course-b3464df7-b2-c0",
+        "course-b3464df7-b0-c0",
+        "dorm-d75f1fc0-b4-c0",
+        "dorm-d75f1fc0-b0-c0"
+      ],
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "q15",
+      "question": "申请缓考需要提前几天提交申请？",
+      "gold_chunk_ids": [
+        "course-b3464df7-b2-c0"
+      ],
+      "top_ids": [
+        "course-b3464df7-b2-c0",
+        "lab-a202d9fc-b1-c0",
+        "course-b3464df7-b1-c0",
+        "lab-a202d9fc-b3-c0",
+        "dorm-d75f1fc0-b4-c0"
+      ],
+      "first_relevant_rank": 1
+    },
+    {
+      "id": "q16",
+      "question": "宿舍网络每天晚上几点断开？",
+      "gold_chunk_ids": [
+        "dorm-d75f1fc0-b0-c0"
+      ],
+      "top_ids": [
+        "dorm-d75f1fc0-b0-c0",
+        "library-e9437fea-b2-c0",
+        "dorm-d75f1fc0-b3-c0",
+        "lab-a202d9fc-b1-c0",
+        "library-e9437fea-b1-c0"
+      ],
+      "first_relevant_rank": 1
+    }
+  ],
+  "out_of_domain_details": [
+    {
+      "id": "q17",
+      "question": "学校食堂早上几点开始供应早餐？",
+      "false_hit": false,
+      "max_score": 0.0
+    },
+    {
+      "id": "q18",
+      "question": "校园卡丢失以后应该如何补办？",
+      "false_hit": false,
+      "max_score": 0.0
+    },
+    {
+      "id": "q19",
+      "question": "学校一共有几个校区？",
+      "false_hit": false,
+      "max_score": 0.0
+    },
+    {
+      "id": "q20",
+      "question": "如何申请国家奖学金？",
+      "false_hit": false,
+      "max_score": 0.0
+    }
+  ]
+}
