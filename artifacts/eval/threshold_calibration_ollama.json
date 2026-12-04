@@ -1,0 +1,37 @@
+{
+  "embedder": "ollama:bge-m3",
+  "protocol": "开发集 q01-q10 选阈值，保留集 q11-q20 验证",
+  "in_domain_scores": {
+    "q01": 0.8424,
+    "q02": 0.8164,
+    "q03": 0.8564,
+    "q04": 0.7819,
+    "q05": 0.702,
+    "q06": 0.8217,
+    "q07": 0.7897,
+    "q08": 0.8148,
+    "q09": 0.8405,
+    "q10": 0.8362,
+    "q11": 0.6219,
+    "q12": 0.7268,
+    "q13": 0.7934,
+    "q14": 0.7703,
+    "q15": 0.7474,
+    "q16": 0.8183
+  },
+  "out_of_domain_scores": {
+    "q17": 0.5845,
+    "q18": 0.5559,
+    "q19": 0.5017,
+    "q20": 0.4855
+  },
+  "dev_min": 0.702,
+  "out_of_domain_max": 0.5845,
+  "suggested_threshold": 0.64,
+  "dev_coverage": "10/10",
+  "holdout_domain_coverage": "5/6",
+  "holdout_missed": [
+    "q11"
+  ],
+  "out_of_domain_false_hits": []
+}

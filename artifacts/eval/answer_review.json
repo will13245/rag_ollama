@@ -1,0 +1,313 @@
+{
+  "note": "自动初筛结果，人工复核栏需逐题填写；不得以自动结果代替人工审查。",
+  "generator": "ollama",
+  "rows": [
+    {
+      "question": "本科生一次最多可以借多少册图书？",
+      "mode": "ollama",
+      "refused": false,
+      "reason": "答案正文为空，需人工核对",
+      "answer": "[S1]",
+      "citation_ids": [
+        1
+      ],
+      "unverified_citations": [],
+      "citation_valid": true,
+      "empty_answer": true,
+      "numbers_in_answer": [],
+      "numbers_not_in_cited_text": [],
+      "citations": [
+        {
+          "index": 1,
+          "source": "library.md · 一、借阅权限与数量",
+          "score": 0.8424,
+          "chunk_id": "library-e9437fea-b0-c0"
+        },
+        {
+          "index": 2,
+          "source": "library.md · 二、借阅期限与续借",
+          "score": 0.71,
+          "chunk_id": "library-e9437fea-b1-c0"
+        }
+      ],
+      "latency_ms": 6361.6
+    },
+    {
+      "question": "每册图书最多可以续借几次，每次延长多少天？",
+      "mode": "ollama",
+      "refused": false,
+      "reason": null,
+      "answer": "每册图书最多可以续借2次，每次延长15天。 [S1]",
+      "citation_ids": [
+        1
+      ],
+      "unverified_citations": [],
+      "citation_valid": true,
+      "empty_answer": false,
+      "numbers_in_answer": [
+        "2",
+        "15"
+      ],
+      "numbers_not_in_cited_text": [],
+      "citations": [
+        {
+          "index": 1,
+          "source": "library.md · 二、借阅期限与续借",
+          "score": 0.8164,
+          "chunk_id": "library-e9437fea-b1-c0"
+        },
+        {
+          "index": 2,
+          "source": "library.md · 一、借阅权限与数量",
+          "score": 0.726,
+          "chunk_id": "library-e9437fea-b0-c0"
+        },
+        {
+          "index": 3,
+          "source": "library.md · 三、逾期与赔偿",
+          "score": 0.646,
+          "chunk_id": "library-e9437fea-b2-c0"
+        }
+      ],
+      "latency_ms": 11330.8
+    },
+    {
+      "question": "图书逾期每天每册要交多少滞纳金？",
+      "mode": "ollama",
+      "refused": false,
+      "reason": null,
+      "answer": "图书逾期每天每册要交0.2元滞纳金。 [S1]",
+      "citation_ids": [
+        1
+      ],
+      "unverified_citations": [],
+      "citation_valid": true,
+      "empty_answer": false,
+      "numbers_in_answer": [
+        "0.2"
+      ],
+      "numbers_not_in_cited_text": [],
+      "citations": [
+        {
+          "index": 1,
+          "source": "library.md · 三、逾期与赔偿",
+          "score": 0.8564,
+          "chunk_id": "library-e9437fea-b2-c0"
+        }
+      ],
+      "latency_ms": 7704.4
+    },
+    {
+      "question": "单册图书的滞纳金上限是多少钱？",
+      "mode": "ollama",
+      "refused": false,
+      "reason": null,
+      "answer": "单册图书的滞纳金上限是20元，来自[S1]。 [S1]提到单册滞纳金累计上限为20元。\n\n[S1]",
+      "citation_ids": [
+        1
+      ],
+      "unverified_citations": [],
+      "citation_valid": true,
+      "empty_answer": false,
+      "numbers_in_answer": [
+        "20",
+        "20"
+      ],
+      "numbers_not_in_cited_text": [],
+      "citations": [
+        {
+          "index": 1,
+          "source": "library.md · 三、逾期与赔偿",
+          "score": 0.7819,
+          "chunk_id": "library-e9437fea-b2-c0"
+        },
+        {
+          "index": 2,
+          "source": "library.md · 一、借阅权限与数量",
+          "score": 0.655,
+          "chunk_id": "library-e9437fea-b0-c0"
+        }
+      ],
+      "latency_ms": 9125.5
+    },
+    {
+      "question": "图书馆周六和周日的开放时间是几点到几点？",
+      "mode": "ollama",
+      "refused": false,
+      "reason": null,
+      "answer": "图书馆周六和周日的开放时间是 09:00 至 21:00，[S1]。",
+      "citation_ids": [
+        1
+      ],
+      "unverified_citations": [],
+      "citation_valid": true,
+      "empty_answer": false,
+      "numbers_in_answer": [
+        "09",
+        "00",
+        "21",
+        "00"
+      ],
+      "numbers_not_in_cited_text": [],
+      "citations": [
+        {
+          "index": 1,
+          "source": "library.md · 四、开放时间",
+          "score": 0.702,
+          "chunk_id": "library-e9437fea-b3-c0"
+        }
+      ],
+      "latency_ms": 15122.2
+    },
+    {
+      "question": "研讨间需要提前多久预约？",
+      "mode": "ollama",
+      "refused": false,
+      "reason": null,
+      "answer": "[S1] library.md · 五、研讨间预约  \n研讨间需提前 1 天在图书馆系统预约。每次预约最长使用 2 小时。研讨间最少使用人数为 3 人。  \n\n[S1]",
+      "citation_ids": [
+        1
+      ],
+      "unverified_citations": [],
+      "citation_valid": true,
+      "empty_answer": false,
+      "numbers_in_answer": [
+        "1",
+        "2",
+        "3"
+      ],
+      "numbers_not_in_cited_text": [],
+      "citations": [
+        {
+          "index": 1,
+          "source": "library.md · 五、研讨间预约",
+          "score": 0.8217,
+          "chunk_id": "library-e9437fea-b4-c0"
+        }
+      ],
+      "latency_ms": 5724.7
+    },
+    {
+      "question": "研讨间一次最长可以使用多长时间？",
+      "mode": "ollama",
+      "refused": false,
+      "reason": null,
+      "answer": "[S1]中的内容明确指出“每次预约最长使用 2 小时”，因此答案是 [S1]。",
+      "citation_ids": [
+        1
+      ],
+      "unverified_citations": [],
+      "citation_valid": true,
+      "empty_answer": false,
+      "numbers_in_answer": [
+        "2"
+      ],
+      "numbers_not_in_cited_text": [],
+      "citations": [
+        {
+          "index": 1,
+          "source": "library.md · 五、研讨间预约",
+          "score": 0.7897,
+          "chunk_id": "library-e9437fea-b4-c0"
+        }
+      ],
+      "latency_ms": 7347.0
+    },
+    {
+      "question": "实验室有几台高性能计算服务器？",
+      "mode": "ollama",
+      "refused": false,
+      "reason": null,
+      "answer": "[4] [S1]",
+      "citation_ids": [
+        1
+      ],
+      "unverified_citations": [],
+      "citation_valid": true,
+      "empty_answer": false,
+      "numbers_in_answer": [
+        "4"
+      ],
+      "numbers_not_in_cited_text": [],
+      "citations": [
+        {
+          "index": 1,
+          "source": "lab.md · 一、设备清单",
+          "score": 0.8148,
+          "chunk_id": "lab-a202d9fc-b0-c0"
+        },
+        {
+          "index": 2,
+          "source": "lab.md · 二、申请流程",
+          "score": 0.6432,
+          "chunk_id": "lab-a202d9fc-b1-c0"
+        }
+      ],
+      "latency_ms": 6645.0
+    },
+    {
+      "question": "使用高性能计算服务器需要提前几个工作日申请？",
+      "mode": "ollama",
+      "refused": false,
+      "reason": null,
+      "answer": "[S1] lab.md · 二、申请流程\n使用高性能计算服务器需提前 3 个工作日在管理系统提交申请。",
+      "citation_ids": [
+        1
+      ],
+      "unverified_citations": [],
+      "citation_valid": true,
+      "empty_answer": false,
+      "numbers_in_answer": [
+        "3"
+      ],
+      "numbers_not_in_cited_text": [],
+      "citations": [
+        {
+          "index": 1,
+          "source": "lab.md · 二、申请流程",
+          "score": 0.8405,
+          "chunk_id": "lab-a202d9fc-b1-c0"
+        },
+        {
+          "index": 2,
+          "source": "lab.md · 三、使用限制",
+          "score": 0.7276,
+          "chunk_id": "lab-a202d9fc-b2-c0"
+        }
+      ],
+      "latency_ms": 5452.8
+    },
+    {
+      "question": "单次使用高性能计算服务器最长可以多少小时？",
+      "mode": "ollama",
+      "refused": false,
+      "reason": null,
+      "answer": "单次使用高性能计算服务器最长可以6小时。 [S1]",
+      "citation_ids": [
+        1
+      ],
+      "unverified_citations": [],
+      "citation_valid": true,
+      "empty_answer": false,
+      "numbers_in_answer": [
+        "6"
+      ],
+      "numbers_not_in_cited_text": [],
+      "citations": [
+        {
+          "index": 1,
+          "source": "lab.md · 三、使用限制",
+          "score": 0.8362,
+          "chunk_id": "lab-a202d9fc-b2-c0"
+        },
+        {
+          "index": 2,
+          "source": "lab.md · 二、申请流程",
+          "score": 0.6903,
+          "chunk_id": "lab-a202d9fc-b1-c0"
+        }
+      ],
+      "latency_ms": 6852.4
+    }
+  ]
+}

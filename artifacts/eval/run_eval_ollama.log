@@ -1,0 +1,30 @@
+﻿.\.venv\Scripts\python.exe : Traceback (most recent call last):
+At line:15 char:3488
++ ... pgrep\bin'; .\.venv\Scripts\python.exe -m scripts.run_eval --embedder ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\super\Desktop\homework\homework1\rag_ollama\scripts\run_eval.py", line 95, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "C:\Users\super\Desktop\homework\homework1\rag_ollama\scripts\run_eval.py", line 74, in main
+    answer = pipeline.answer(question["question"])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\super\Desktop\homework\homework1\rag_ollama\src\rag\pipeline.py", line 48, in answer
+    raw = self.generator.generate(question, retrieved)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\super\Desktop\homework\homework1\rag_ollama\src\rag\generator.py", line 106, in generate
+    raise GeneratorError("模型返回空内容")
+src.rag.generator.GeneratorError: 模型返回空内容
+嵌入后端：ollama:bge-m3
+问题集：16 域内 + 4 域外
+  recall@1: 1.0
+  recall@3: 1.0
+  recall@5: 1.0
+  MRR: 1.0
+  无答案误命中率: 0.0
+  延迟 mean=68.6ms p95=93.0ms
+已保存：C:\Users\super\Desktop\homework\homework1\rag_ollama\artifacts\eval\retrieval_report.json

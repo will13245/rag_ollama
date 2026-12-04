@@ -1,0 +1,7 @@
+﻿* 778b980 (HEAD -> feature/rag-evidence, origin/feature/rag-evidence) docs: add experiment report model inventory and measured results
+* 1e0b97c test: add 60 pytest cases across ingest index retrieval and safety
+* d7b9999 feat(eval): add 20-question retrieval benchmark and threshold calibration
+* 0784baa feat(answer): add ollama deepseek generation with citation guard and refusal
+* 83f9a60 feat(retrieval): add faiss index with consistency checks and thresholded search
+* 1263e8f feat(ingest): parse txt md pdf with source metadata and chunking
+* a4de8ad (origin/main) chore: initialize rag project scaffold

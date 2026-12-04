@@ -16,27 +16,33 @@ ollama pull deepseek-r1:1.5b
 ollama list
 ```
 
-## 模型清单
+## 模型清单（2026-11-30 本机实测）
 
-| 用途 | 模型 ID | 参数量 | 上下文 | 许可证 | 来源 |
-| --- | --- | --- | --- | --- | --- |
-| 文本嵌入 | `bge-m3` | 约 568M | 8192 | MIT（BAAI，以模型卡为准） | https://ollama.com/library/bge-m3 |
-| 生成 | `deepseek-r1:1.5b` | 1.5B（q4 量化） | 默认 2048 | MIT（DeepSeek-R1，以模型卡为准） | https://ollama.com/library/deepseek-r1 |
+| 用途 | 模型 ID | Ollama ID（digest 前 12 位） | 大小 | 量化 | 参数量 | 上下文 | 许可证 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 文本嵌入 | `bge-m3:latest` | `790764642607` | 1.2 GB | F16 | 566.70M（bert） | 8192 | MIT |
+| 生成 | `deepseek-r1:1.5b` | `e0979632db5a` | 1.1 GB | Q4_K_M | 1.8B（qwen2） | 131072 | MIT |
 
-> 实际下载大小、量化方式与摘要以本机 `ollama list` / `ollama show <model>` 输出为准；
-> 不同 Ollama 版本可能更新量化包，请自行记录。
+来源：
 
-## 记录要求
+- bge-m3：https://ollama.com/library/bge-m3 （上游 BAAI）
+- deepseek-r1：https://ollama.com/library/deepseek-r1 （上游 DeepSeek）
 
-首次拉取后请在本文件补充实测信息：
+实测命令与关键输出：
 
-```
+```powershell
 ollama list
+# bge-m3:latest      790764642607    1.2 GB
+# deepseek-r1:1.5b   e0979632db5a    1.1 GB
+
 ollama show bge-m3
+# embedding length 1024, quantization F16, parameters 566.70M
+
 ollama show deepseek-r1:1.5b
+# quantization Q4_K_M, parameters 1.8B, capabilities: tools thinking completion
 ```
 
-需要记录的字段：模型 ID、digest（SHA256）、大小、量化格式、拉取日期。
+> 复现时请以本机 `ollama list` / `ollama show` 输出为准：同一模型可能随上游更新而变更 digest 与量化包。
 
 ## 离线说明
 
